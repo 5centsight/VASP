@@ -1,0 +1,3 @@
+-record(station,      {number :: binary(), stream_url :: binary()}).
+-record(station_order,{position :: integer(), number :: binary()}).
+-record(admin_user,  {login :: binary(),  password :: binary()}).

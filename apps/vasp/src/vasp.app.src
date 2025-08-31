@@ -1,0 +1,16 @@
+{application, vasp, [
+    {description, "VoIp Audio Stream Player"},
+    {vsn, "1.0.0"},
+    {registered, []},
+    {mod, {vasp_app, []}},
+    {applications, [
+        kernel,
+        stdlib,
+        mnesia,
+        nksip
+    ]},
+    {env, []},
+    {modules, []},
+    {licenses, ["Apache-2.0"]},
+    {links, []}
+]}.
