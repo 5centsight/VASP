@@ -1,12 +1,6 @@
-FROM erlang:21
+FROM erlang:21-alpine
 
-RUN sed -i 's/deb.debian.org/archive.debian.org/g' /etc/apt/sources.list && \
-    sed -i 's|security.debian.org|archive.debian.org/|g' /etc/apt/sources.list && \
-    sed -i '/buster-updates/d' /etc/apt/sources.list && \
-    apt-get update && \
-    apt-get install -y ffmpeg && \
-    rm -rf /var/lib/apt/lists/*
-    
+RUN apk add --no-cache ffmpeg git make
 WORKDIR /app
 
 COPY . .
